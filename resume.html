@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ming Yang Ong — Resume</title>
+<div id="resume"></div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+  fetch('resume.md')
+    .then(r => r.text())
+    .then(md => document.getElementById('resume').innerHTML = marked.parse(md));
+</script>
