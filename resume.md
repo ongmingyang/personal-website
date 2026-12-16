@@ -4,7 +4,7 @@ me@ongmingyang.com · www.ongmingyang.com · SF Bay Area
 
 ## Summary
 
-Engineer with a decade of experience building large-scale data, ranking, and ML infrastructure in the US and China, educated at MIT (B.S. in Math & CS, M.Eng. in CS at LIDS). Spent 8.5 years at Meta, most recently leading ML training data for Video Recommendations across capacity, delivery, privacy, and data systems. Currently focusing on robotics simulation and machine learning.
+Engineer with a decade of experience building large-scale data, ranking, and ML infrastructure in the US and China, educated at MIT (B.S. in Math & CS, M.Eng. in CS at LIDS). Spent 8.5 years at Meta, most recently leading ML training data for Video Recommendations across capacity, delivery, and data infra. Currently focusing on robotics simulation and machine learning.
 
 ## Experience
 
@@ -15,7 +15,7 @@ Engineer with a decade of experience building large-scale data, ranking, and ML 
 Built Vision-Language-Action models for full-body robotic control and distributed infrastructure for training, inference, and physics simulation. 
 
 - Control & Learning: Trained multimodal embodied policies combining Qwen's KV backbone with diffusion planning (CFM), reinforcement learning (PPO) and LoRA alignment. 
-- ML infra: Deployed MuJoCo physics and inference model workers on distributed GPU hardware coordinated with CPU request scaling. Deployed model training infra to ablate, evaluate, and iterate on 100+ policies.
+- ML infra: Deployed MuJoCo physics and inference model workers on distributed GPU hardware coordinated with CPU request scaling. Developed model training infra to ablate, evaluate, and iterate on 100+ policies.
 
 ### Meta — Menlo Park, California
 
