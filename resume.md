@@ -1,12 +1,12 @@
 # Ming Yang Ong
 
-me@ongmingyang.com · www.ongmingyang.com · SF Bay Area
+me@ongmingyang.com · [ongmingyang.com](https://ongmingyang.com) · SF Bay Area
 
-## Summary
+## 📝 Summary
 
-Engineer with a decade of experience building large-scale data, ranking, and ML infrastructure in the US and China, educated at MIT (B.S. in Math & CS, M.Eng. in CS at LIDS). Spent 8.5 years at Meta, most recently leading ML training data for Video Recommendations across capacity, delivery, and data infra. Currently focusing on robotics simulation and machine learning.
+Engineer with a decade of experience building large-scale data, ranking, and ML infrastructure in the US and China, educated at MIT (B.S. in Math & CS, M.Eng. in CS at [LIDS](https://lids.mit.edu)). Spent 8.5 years at Meta, most recently leading ML training data for Video Recommendations across capacity, delivery, and data infra. Currently focusing on robotics simulation and machine learning.
 
-## Experience
+## 💼 Experience
 
 ### Robotics Simulation & Machine Learning
 
@@ -64,7 +64,7 @@ Cloud infrastructure management, compliance, and administration.
 
 Third Sergeant, 9th Division Infantry.
 
-## Education
+## 🎓 Education
 
 ### Massachusetts Institute of Technology — Cambridge, Massachusetts
 
@@ -86,12 +86,12 @@ Research Assistant, Laboratory for Information and Decision Systems.
 
 - International Olympiads: 2009 IPhO Silver, 2008 APAO Bronze, 2008 IOAA Honorable Mention.
 
-## Languages
+## 🗪 Languages
 
 - English — native
 - 中文 — fluent
 - Português — B2 (Celpe-Bras Intermediário Superior)
 
-## Community
+## 🌍 Community
 
 - Run a nonprofit for Afro-Brazilian cultural expressions (No Balanço D'Angola) in the Greater SF Bay Area. We collaborate in partnership with La Peña Cultural Center and are sponsored by the Alliance for California Traditional Arts.
