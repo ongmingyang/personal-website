@@ -21,8 +21,8 @@ Built Vision-Language-Action models for full-body robotic control and distribute
 
 *Software Engineer, Video Recommendations / ML Infrastructure, 2024–2026*
 
-- Technical leader for ML training data across Facebook video ranking and recommendations. Infra processed tens of billions of events daily (\~$100M annual compute scale, hundreds of GB/s egress and hundreds of petabyte scale storage).
-- Scope included capacity efficiency and planning, delivery and logging, data lifecycle, data quality, latency, and analytics.
+- Technical leader for ML training data across Facebook video ranking and recommendations. Infra processed tens of billions of events daily (\~$100M annual compute scale, hundreds of GB/s egress and hundreds of petabytes scale storage).
+- Scope included capacity efficiency and planning, delivery and logging, data lifecycle, data quality, freshness, latency, and analytics.
 
 *Privacy Engineer, 2022–2024*
 
