@@ -12,10 +12,10 @@ Engineer with a decade of experience building large-scale data, ranking, and ML 
 
 *Independent Project, 2026–present*
 
-Built Vision-Language-Action models for full-body robotic control and distributed infrastructure for training, inference, and physics simulation. 
+Developed Vision-Language-Action models for full-body robotic control and distributed infrastructure for training, inference, and physics simulation. 
 
 - Control & Learning: Trained multimodal embodied policies combining Qwen's KV backbone with diffusion planning (CFM), reinforcement learning (PPO) and LoRA alignment. 
-- ML infra: Deployed MuJoCo physics and inference model workers on distributed GPU hardware coordinated with CPU request scaling. Developed model training infra to ablate, evaluate, and iterate on 100+ policies.
+- ML infra: Deployed MuJoCo physics and inference model workers on distributed GPU hardware coordinated with CPU request scaling. Built model training infra to ablate, evaluate, and iterate on 100+ policies.
 
 ### Meta — Menlo Park, California
 
@@ -70,11 +70,15 @@ Third Sergeant, 9th Division Infantry.
 
 *M.Eng. in Computer Science, 2016–2017*
 
-Research Assistant, Laboratory for Information and Decision Systems. Thesis: *Understanding Generalization.*
+Research Assistant, Laboratory for Information and Decision Systems. 
+
+- Research areas: Stochastic Gradient Descent, Non Convex Optimization and Generalization.
 
 ### Massachusetts Institute of Technology — Cambridge, Massachusetts
 
 *Double B.S. in Computer Science and Mathematics, 2012–2016*
+
+- Research areas: QUBO and Max Cut on Chimera graphs, Simulated Annealing.
 
 ### Hwa Chong Institution — Singapore
 
