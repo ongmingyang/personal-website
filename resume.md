@@ -1,6 +1,6 @@
 # Ming Yang Ong
 
-me@ongmingyang.com · [ongmingyang.com](https://ongmingyang.com) · SF Bay Area
+me@ongmingyang.com · [www.ongmingyang.com](https://ongmingyang.com) · SF Bay Area
 
 ## 📝 Summary
 
